@@ -58,7 +58,7 @@
         "**/lib/python*/**": true, // Python
         "**/opt/go/libexec/src/**": true, // Go
         "**/sdk/go*/src/**": true, // Go
-        "**/typeshed-fallback/**": true, // Python
+        "**/vendored/typeshed/**": true, // Python
         "/usr/local/go/src/**": true // Go
     },
     "git.autofetch": true,
@@ -84,17 +84,6 @@
     "markdown.extension.toc.levels": "2..6",
     "oneDarkPro.bold": true,
     "protobuf.autoDetection.prompted": true,
-    "python.analysis.completeFunctionParens": true,
-    "python.analysis.extraCommitChars": true,
-    "python.analysis.inlayHints.callArgumentNames": "partial",
-    "python.analysis.inlayHints.variableTypes": true,
-    "python.analysis.languageServerMode": "full",
-    "python.analysis.typeCheckingMode": "standard",
-    "python.analysis.typeEvaluation.deprecateTypingAliases": true,
-    "python.analysis.typeEvaluation.enableReachabilityAnalysis": true,
-    "python.analysis.typeEvaluation.strictDictionaryInference": true,
-    "python.analysis.typeEvaluation.strictListInference": true,
-    "python.analysis.typeEvaluation.strictSetInference": true,
     "redhat.telemetry.enabled": false,
     "remote.autoForwardPortsSource": "hybrid",
     "rust-analyzer.check.command": "clippy",
@@ -120,6 +109,8 @@
     "tooltitude.json.tags.style": "snakeCase",
     "tooltitude.shadowInspectionEnabled": true,
     "tooltitude.unusedParamsEnabled": true,
+    "ty.completions.completeFunctionParentheses": true,
+    "ty.diagnosticMode": "workspace",
     "workbench.colorTheme": "One Dark Pro",
     "workbench.iconTheme": "material-icon-theme",
     "workbench.tree.indent": 22,

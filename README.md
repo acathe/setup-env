@@ -51,6 +51,7 @@ curl -fsSL https://raw.githubusercontent.com/acathe/setup-env/master/main.sh \
 
 ```bash
 xargs -L1 code --install-extension < debian/vscode/extensions.txt
+code --uninstall-extension ms-python.vscode-pylance
 ```
 
 ## 3. Container
