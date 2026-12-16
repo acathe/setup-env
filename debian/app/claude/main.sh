@@ -7,7 +7,6 @@ CODE_PYTHON="${CODE_PYTHON:-0}"
 CODE_RUST="${CODE_RUST:-0}"
 
 APP_GHOSTTY="${APP_GHOSTTY:-0}"
-APP_GIT="${APP_GIT:-0}"
 
 install_settings() {
     mkdir -p "$HOME/.claude"
@@ -24,11 +23,6 @@ install_settings() {
 
 install_plugin() {
     claude plugin marketplace add 'anthropics/claude-plugins-official'
-    claude plugin install 'superpowers@claude-plugins-official'
-
-    if [[ $APP_GIT == '1' ]]; then
-        claude plugin install 'commit-commands@claude-plugins-official'
-    fi
 
     if [[ $CODE_GO == '1' ]]; then
         go install 'golang.org/x/tools/gopls@latest'
