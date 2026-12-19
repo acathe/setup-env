@@ -13,10 +13,5 @@
         "ENABLE_TOOL_SEARCH": "true",
         "CLAUDE_CODE_ENABLE_EXPERIMENTAL_ADVISOR_TOOL": "1"
     },
-    "advisorModel": "",
-    "modelSettings": {
-        "": {
-            "autoCompactWindow": 0
-        }
-    }
+    "advisorModel": ""
 }

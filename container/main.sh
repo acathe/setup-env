@@ -26,7 +26,7 @@ parse_args() {
 }
 
 main() {
-    if [[ $IMAGE != "magpie" ]]; then
+    if [[ ! -f "./$IMAGE/main.sh" ]]; then
         printf 'Unsupported image: %s\n' "${IMAGE:-<empty>}" >&2
         return 1
     fi
