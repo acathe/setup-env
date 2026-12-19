@@ -26,7 +26,8 @@ parse_args() {
 }
 
 main() {
-    if [[ ! -f "./$IMAGE/main.sh" ]]; then
+    if [[ -z $IMAGE || $IMAGE == '.' || $IMAGE == '..' || $IMAGE == */* ]] \
+        || [[ ! -f "./$IMAGE/main.sh" ]]; then
         printf 'Unsupported image: %s\n' "${IMAGE:-<empty>}" >&2
         return 1
     fi

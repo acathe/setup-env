@@ -59,7 +59,3 @@ xargs -L1 code --install-extension < debian/vscode/extensions.txt
 curl -fsSL https://raw.githubusercontent.com/acathe/setup-env/master/main.sh \
     | bash -s -- --setup container [--flag]
 ```
-
-| main args        | script args |
-| ---------------- | ----------- |
-| `--image magpie` |             |
